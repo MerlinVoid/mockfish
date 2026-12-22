@@ -6,6 +6,44 @@ The project combines knowledge-based decision-making, adversarial search and heu
 
 ---
 
+## Application Screenshots
+
+<table>
+  <tr>
+    <td align="center" valign="top">
+      <img src="assets/screenshots/01-initial-board.jpg" alt="Mockfish initial chessboard and application interface" width="320" /><br />
+      <strong>1. Initial Board</strong><br />
+      <sub>Starting chessboard and application interface (<code>New game started. White to move.</code>).</sub>
+    </td>
+    <td align="center" valign="top">
+      <img src="assets/screenshots/02-opening-book-move.jpg" alt="Mockfish responding with e7e5 from its opening book" width="320" /><br />
+      <strong>2. Opening Book Move</strong><br />
+      <sub>Engine responding with <code>e7e5</code> using its opening knowledge base (<code>Source: Knowledge Base | Opening Book</code>).</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" valign="top">
+      <img src="assets/screenshots/03-gameplay.png" alt="Mockfish midgame position showing depth-3 Alpha-Beta search telemetry" width="320" /><br />
+      <strong>3. Gameplay</strong><br />
+      <sub>Midgame position after <code>g4h5</code> showing search telemetry (<code>Depth: 3 | Nodes: 2579 | Eval: -0.25</code>).</sub>
+    </td>
+    <td align="center" valign="top">
+      <img src="assets/screenshots/04-game-over.png" alt="Mockfish game-over overlay with Play Again and Review Board actions" width="320" /><br />
+      <strong>4. Game Over</strong><br />
+      <sub>Game-over overlay showing <code>BLACK WINS!</code> with <strong>Play Again</strong> and <strong>Review Board</strong> actions.</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" valign="top" colspan="2">
+      <img src="assets/screenshots/05-checkmate-review.png" alt="Final board position with checkmated White king highlighted on b4" width="320" /><br />
+      <strong>5. Checkmate Review</strong><br />
+      <sub>Final board position with the checkmated White king highlighted on <code>b4</code> after Black's queen move to <code>c5</code>.</sub>
+    </td>
+  </tr>
+</table>
+
+---
+
 ## AI Algorithms and Techniques
 
 - **Knowledge-Based Decision-Making:** Opening book retrieval using FEN-based position matching.
