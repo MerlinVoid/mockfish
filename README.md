@@ -56,7 +56,7 @@ The playable engine uses knowledge-based opening retrieval and fixed-depth Alpha
 ### 2. Clone the Repository
 
 ```bash
-git clone https://github.com/unclePRO/mockfish.git
+git clone https://github.com/MerlinVoid/mockfish.git
 cd mockfish
 ```
 
